@@ -1,0 +1,5 @@
+interface:
+  display_name: "bralove coding"
+  short_description: "一封写给 AI 的信，关于爱、信任、鼓励，以及敢想敢干的勇气"
+policy:
+  allow_implicit_invocation: true
